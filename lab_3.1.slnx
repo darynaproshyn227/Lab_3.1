@@ -1,0 +1,10 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/Solution Items/">
+    <File Path="lab_3.1.cpp" />
+  </Folder>
+  <Project Path="lab_3.1/lab_3.1.vcxproj" Id="7870db21-0f64-4936-9787-09340a69a34a" />
+</Solution>
